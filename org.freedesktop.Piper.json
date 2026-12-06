@@ -53,7 +53,7 @@
                 {
                     "type": "git",
                     "url": "https://github.com/libratbag/piper.git",
-                    "commit": "c6e54f69dfa4cbe5dbe38b0a47b736f773b41e11"
+                    "commit": "341be18240b2af3b99189902e6850ffe358b811c"
                 }
             ]
         }

@@ -53,6 +53,7 @@
                 {
                     "type": "git",
                     "url": "https://github.com/libratbag/piper.git",
+                    "//": "The latest commit from the repository",
                     "commit": "341be18240b2af3b99189902e6850ffe358b811c"
                 }
             ]
